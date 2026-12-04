@@ -92,6 +92,7 @@ Mantenida por [Matias Montico](https://github.com/MatiasConsultor) · [Impulso P
 - [Zapier](https://zapier.com) 🟢 - La plataforma de automatización más conocida, con agentes de IA.
 - [n8n](https://n8n.io) 🟢 🇪🇺 - Código abierto y autoalojable. Ideal si necesitas control total sobre tus datos.
 - [Power Automate](https://www.microsoft.com/es-es/power-platform/products/power-automate) 💳 - Automatización del ecosistema Microsoft.
+- [Kliv](https://kliv.dev/es) 🟢 - Crea una app web para tu negocio (reservas, área de clientes, tienda) describiéndola con tus palabras, con inicio de sesión, pagos y alojamiento incluidos.
 
 ## Formación gratuita en IA
 
