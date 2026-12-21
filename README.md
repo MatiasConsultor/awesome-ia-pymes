@@ -49,6 +49,7 @@ Mantenida por [Matias Montico](https://github.com/MatiasConsultor) · [Impulso P
 
 - [Adobe Express](https://www.adobe.com/express/) 🟢 - Plantillas y edición rápida con IA generativa.
 - [Adobe Firefly](https://firefly.adobe.com) 🟢 - Generación de imágenes con IA pensada para uso comercial.
+- [Ace Data Cloud Studio](https://studio.acedata.cloud/) 💳 - Permite partir de una foto de producto y preparar variantes de imagen para un catálogo o un cartel desde el navegador.
 
 ## Vídeo y audio
 
