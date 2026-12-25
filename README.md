@@ -104,6 +104,8 @@ Mantenida por [Matias Montico](https://github.com/MatiasConsultor) · [Impulso P
 - [Prompts de IA para pymes y autónomos](https://github.com/MatiasConsultor/prompts-ia-pymes) 🆓 - 24 prompts listos para marketing, ventas, administración, productividad y RR. HH.
 - [Prompts de IA para escalar las ventas](https://github.com/MatiasConsultor/prompts-ventas-ia) 🆓 - 30 prompts para todo el embudo comercial.
 
+- [Awesome Free AI](https://awesome-free-ai.yanstd.dev/) 🆓 - Catálogo open-source verificado a diario de herramientas, chats, APIs y agentes de IA gratuitos con sus límites reales y fuentes oficiales ([GitHub](https://github.com/yanstd888/awesome-free-ai)).
+
 ## Privacidad y RGPD
 
 Antes de usar cualquier herramienta con datos de tu empresa:
