@@ -42,6 +42,7 @@ Mantenida por [Matias Montico](https://github.com/MatiasConsultor) · [Impulso P
 ## Marketing y redes sociales
 
 - [Metricool](https://metricool.com) 🟢 🇪🇸 - Planifica, publica y analiza tus redes sociales desde un solo panel, con asistente de IA.
+- [Sofia](https://www.sofia-post.com/en) 🟢 🇪🇺 - Convierte fotos de productos en borradores de publicaciones que puedes revisar y programar desde WhatsApp.
 - [Buffer](https://buffer.com) 🟢 - Programación de publicaciones con asistente de IA para generar textos.
 - [Canva](https://www.canva.com) 🟢 - Diseño de posts, carruseles y presentaciones con funciones de IA integradas.
 
